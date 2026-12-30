@@ -1,0 +1,16 @@
+C:\Users\fohtinok\Desktop\KT-2\Monolith\bin\Debug\net8.0\Monolith.exe
+C:\Users\fohtinok\Desktop\KT-2\Monolith\bin\Debug\net8.0\Monolith.deps.json
+C:\Users\fohtinok\Desktop\KT-2\Monolith\bin\Debug\net8.0\Monolith.runtimeconfig.json
+C:\Users\fohtinok\Desktop\KT-2\Monolith\bin\Debug\net8.0\Monolith.runtimeconfig.dev.json
+C:\Users\fohtinok\Desktop\KT-2\Monolith\bin\Debug\net8.0\Monolith.dll
+C:\Users\fohtinok\Desktop\KT-2\Monolith\bin\Debug\net8.0\Monolith.pdb
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\Monolith.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\Monolith.AssemblyInfoInputs.cache
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\Monolith.AssemblyInfo.cs
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\Monolith.csproj.CoreCompileInputs.cache
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\Monolith.dll
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\refint\Monolith.dll
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\Monolith.pdb
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\Monolith.genruntimeconfig.cache
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\ref\Monolith.dll
+C:\Users\fohtinok\Desktop\KT-2\Monolith\obj\Debug\net8.0\Monolith.csproj.Up2Date
